@@ -31,7 +31,7 @@ import (
 
 var (
 	vaultVersion      = "latest"
-	bankVaultsVersion = "v1.33.1"
+	bankVaultsVersion = "v1.34.0"
 )
 
 // Installing the operator helm chart before testing
